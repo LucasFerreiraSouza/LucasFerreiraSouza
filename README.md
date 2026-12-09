@@ -1,92 +1,175 @@
-<h1 align="center">👋 Olá! Eu sou Lucas Ferreira</h1>
-
-<p align="center">
-  <strong>Analista de QA • Desenvolvedor Full-Stack</strong><br>
-  React • Node.js • TypeScript • MongoDB • Quality Assurance
-</p>
+# Lucas Ferreira | JabuTI
 
 <p align="center">
   <img src="https://res.cloudinary.com/drcuskkcw/image/upload/v1762472047/Working_Teenage_Mutant_Ninja_Turtles_GIF_bz7gyl.gif" width="220">
 </p>
 
----
+**Analista de QA • Automação • Desenvolvimento de Software • IA Aplicada**
 
-## 🚀 Sobre Mim
-
-🎓 Formação
-
-* FATEC Sorocaba — Análise e Desenvolvimento de Sistemas
-* IFSP Itapetininga — Técnico em Edificações
-
-
-💼 Atuo na área de tecnologia há mais de **3 anos**, com experiência em:
-
-* Quality Assurance (QA)
-* Suporte Técnico
-* Levantamento de Requisitos
-* Product Ownership
-* Desenvolvimento Full-Stack
-
-Atualmente sou **Analista de QA Júnior na Alumisoft**, contribuindo para a qualidade de produtos através de testes, validações de negócio e melhoria contínua.
+Transformando conhecimento em ferramentas, automações e soluções que geram impacto real.
 
 ---
 
-## 🛠️ Tecnologias
+## Sobre Mim
 
-- **Front-end:** React, TypeScript, HTML5, CSS3
-- **Back-end:** Node.js, Express
-- **Banco de Dados:** MongoDB
-- **Ferramentas:** Git, GitHub, Postman, Vercel, Cloudnary, Brevo
-- **Metodologias:** Scrum, Kanban, QA, Levantamento de Requisitos
+Sou Lucas Ferreira, também conhecido como JabuTI.
 
----
+Desde criança utilizo o nickname **JabutiVoador22**. Cresci em Itapetininga (SP) e, sem perceber, aprendi com os jabutis da escola valores que carrego até hoje: paciência, consistência e determinação.
 
-## 🚀 Projetos em Destaque
+Minha curiosidade me levou a explorar computadores de forma autodidata, mas também a passar horas desenhando personagens e estudando guitarra por conta própria. Essas experiências ajudaram a desenvolver minha criatividade, disciplina e capacidade de aprender continuamente.
 
-### 🐢 JabuTI Portfolio
+Minha trajetória profissional começou no suporte técnico e evoluiu para infraestrutura, qualidade de software, produto, automação e desenvolvimento. Essa experiência multidisciplinar me permitiu compreender o ciclo completo de construção de soluções, sempre com foco na geração de valor para usuários e negócios.
 
-Aplicação web para criação e gerenciamento de portfólios digitais.
+Atualmente atuo como **Analista de QA**, trabalhando com qualidade de software, validação de negócio, automação e melhoria contínua. Paralelamente, desenvolvo projetos próprios que unem tecnologia, educação, produtividade e Inteligência Artificial.
 
-🔗 https://portfolio-jabuti-web.vercel.app/?user=lucas_ferreira
+Também venho explorando soluções baseadas em IA, aplicando conceitos de agentes, skills, orquestração de fluxos e RAG em projetos autorais.
 
 ---
 
-### 🎮 Tupã: O Legado da Luz
+## Formação
 
-Jogo educacional gamificado integrado a APIs REST.
+### FATEC Sorocaba
+Tecnólogo em Análise e Desenvolvimento de Sistemas
 
-🔗 https://tupa-web.vercel.app/
-
----
-
-### 🧩 Cubo Mágico 2D
-
-Simulador interativo focado em lógica e algoritmos.
-
-🔗 https://cubo-magico-2d-web.vercel.app/
+### IFSP Itapetininga
+Técnico em Edificações
 
 ---
 
-## 📫 Contato
+## Áreas de Atuação
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://wa.me/5515997651019">
-        <img src="https://img.icons8.com/color/48/whatsapp--v1.png" width="40" alt="WhatsApp"/><br>
-        <sub>WhatsApp</sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="mailto:lucasferreirasouza22@gmail.com">
-        <img src="https://img.icons8.com/color/48/gmail--v1.png" width="40" alt="Email"/><br>
-        <sub>Email</sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/lucas-ferreira-de-souza-758195215">
-        <img src="https://img.icons8.com/color/48/linkedin--v1.png" width="40" alt="LinkedIn"/><br>
-        <sub>LinkedIn</sub>
-      </a>
-    </td>
-  </tr>
+- Quality Assurance
+- Quality Engineering
+- Automação de Testes
+- Testes de API
+- Levantamento de Requisitos
+- Product Discovery
+- Desenvolvimento Full-Stack
+- Inteligência Artificial Aplicada
+- Desenvolvimento de Ferramentas Internas
+
+---
+
+## Tecnologias
+
+### Front-end
+
+- React
+- TypeScript
+- HTML5
+- CSS3
+- Electron
+
+### Back-end
+
+- Node.js
+- Express
+
+### Banco de Dados
+
+- MongoDB
+- SQLite
+- MySQL
+
+### QA & Automação
+
+- Playwright
+- FlaUI
+- Swagger
+- Testes de API
+- Azure DevOps
+
+### Ferramentas
+
+- Git
+- GitHub
+- Postman
+- Vercel
+- Brevo
+- Cloudinary
+
+### Inteligência Artificial
+
+- Agentes
+- RAG
+- Skills
+- Orquestração de Fluxos
+
+---
+
+## Projetos em Destaque
+
+### JabuTI QA
+
+Ferramenta criada para automatizar atividades recorrentes de qualidade de software, permitindo registrar cenários, executar regressões, documentar conhecimento e apoiar a criação de novos testes.
+
+**Link:**  
+https://jabutiqa-web.vercel.app/
+
+---
+
+### JabuTI Portfolio
+
+Plataforma online para criação e divulgação de portfólios digitais, com personalização visual, organização por drag-and-drop e URLs exclusivas.
+
+**Link:**  
+https://portfolio-jabuti-web.vercel.app/?user=lucas_ferreira
+
+---
+
+### Tupã: O Legado da Luz
+
+Projeto que une tecnologia, educação e gamificação utilizando RPG Maker, React, Node.js e MongoDB.
+
+**Link:**  
+https://tupa-web.vercel.app/
+
+---
+
+### Cubo Mágico 2D
+
+Aplicativo Android desenvolvido para estudo de lógica, algoritmos e manipulação espacial.
+
+**Link:**  
+https://cubo-magico-2d-web.vercel.app/
+
+---
+
+### Visão Computacional Aplicada a Patologias do Concreto
+
+Projeto acadêmico voltado à identificação automática de defeitos estruturais utilizando Orange Canvas e técnicas de Data Mining.
+
+---
+
+## Interesses
+
+- Qualidade de Software
+- Automação
+- Inteligência Artificial
+- Desenvolvimento de Produtos
+- Educação e Gamificação
+- Guitarra
+- Desenho
+
+---
+
+## Contato
+
+### WhatsApp
+https://wa.me/5515997242725
+
+### E-mail
+lucasferreirasouza22@gmail.com
+
+### LinkedIn
+https://www.linkedin.com/in/lucasferreiraqa
+
+### GitHub
+https://github.com/LucasFerreiraSouza
+
+### Instagram
+https://www.instagram.com/lucaox
+
+---
+
+> Grandes conquistas são resultado de evolução contínua, resiliência e paixão pelo aprendizado.
