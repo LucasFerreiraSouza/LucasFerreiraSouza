@@ -12,7 +12,7 @@ Transformando conhecimento em ferramentas, automações e soluções que geram i
 
 ## Sobre Mim
 
-Sou Lucas Ferreira, também conhecido como JabuTI.
+Sou Lucas Ferreira, tenho 23 anos, também conhecido como JabutI.
 
 Desde criança utilizo o nickname **JabutiVoador22**. Cresci em Itapetininga (SP) e, sem perceber, aprendi com os jabutis da escola valores que carrego até hoje: paciência, consistência e determinação.
 
