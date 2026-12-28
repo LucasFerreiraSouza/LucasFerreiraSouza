@@ -1,4 +1,4 @@
-# Lucas Ferreira | JabuTI
+# Lucas Ferreira | Jabuti QA
 
 <p align="center">
   <img src="https://res.cloudinary.com/drcuskkcw/image/upload/v1762472047/Working_Teenage_Mutant_Ninja_Turtles_GIF_bz7gyl.gif" width="220">
