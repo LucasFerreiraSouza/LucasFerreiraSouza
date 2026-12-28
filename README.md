@@ -99,7 +99,7 @@ Técnico em Edificações
 
 ## Projetos em Destaque
 
-### JabuTI QA
+### Jabuti QA
 
 Ferramenta criada para automatizar atividades recorrentes de qualidade de software, permitindo registrar cenários, executar regressões, documentar conhecimento e apoiar a criação de novos testes.
 
@@ -108,18 +108,18 @@ https://jabutiqa-web.vercel.app/
 
 ---
 
-### JabuTI Portfolio
+### Jabuti Sites
 
-Plataforma online para criação e divulgação de portfólios digitais, com personalização visual, organização por drag-and-drop e URLs exclusivas.
+Plataforma para criar sites com web design 3D e catálogos com designs modernos, IA integrada, editor visual, analytics e publicação automática, sem precisar programar.
 
 **Link:**  
-https://portfolio-jabuti-web.vercel.app/?user=lucas_ferreira
+https://jabuti-sites.vercel.app/?user=lucas_ferreira
 
 ---
 
 ### Tupã: O Legado da Luz
 
-Projeto que une tecnologia, educação e gamificação utilizando RPG Maker, React, Node.js e MongoDB.
+jogo educativo com RPG Maker, React, Node.js e MongoDB. O jogo consulta uma API na nuvem para receber atualizações de conteúdo, de perguntas e respostas feitas pelos professores.
 
 **Link:**  
 https://tupa-web.vercel.app/
