@@ -110,7 +110,7 @@ https://jabutiqa-web.vercel.app/
 
 ### Jabuti Sites
 
-Plataforma para criar sites com web design 3D e catálogos com designs modernos, IA integrada, editor visual, analytics e publicação automática, sem precisar programar.
+Plataforma para criar sites com profundidade cinematográfica e catálogos com designs modernos, IA integrada, editor visual, analytics e publicação automática, sem precisar programar.
 
 **Link:**  
 https://jabuti-sites.vercel.app/?user=lucas_ferreira
